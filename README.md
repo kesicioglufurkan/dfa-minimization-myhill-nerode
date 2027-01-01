@@ -1,6 +1,8 @@
 # DFA Minimization
 
-A Python script that reduces a deterministic finite automaton (DFA) to its minimal form with the Myhill-Nerode table-filling method. It has no external dependencies.
+**Eleven states in, five states out, same language.**
+
+A Python script that shrinks a deterministic finite automaton (DFA) to its minimal form with the Myhill-Nerode table-filling method. Plain Python, zero dependencies.
 
 ## How it works
 
